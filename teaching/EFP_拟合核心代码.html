@@ -1,0 +1,38 @@
+<!doctype html><html lang=zh-CN><meta charset=utf-8><title>Figure 3(g) · EFP 拟合核心代码</title><style>*{box-sizing:border-box}body{font:17px/1.75 'Microsoft YaHei',sans-serif;color:#18324b;background:#eaf0f2;margin:0}section{max-width:940px;margin:22px auto;background:white;padding:48px}small,b,h3{color:#096b65}h1,h2{font-size:1.65em;margin:.48em 0}h3{font-size:1.12em;margin:1em 0 .2em}p{margin:.55em 0}pre,code{font-family:Consolas,monospace}pre{color:#f0f6ff;background:#16334c;padding:14px 12px;white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px;line-height:1.65}i{font-style:normal;color:#84d5ce;display:inline-block;width:1.6em}aside,div{background:#e7f5f1;border-left:4px solid #158579;padding:.65em 1em;margin:.85em 0}div{background:#eef3fa;border-color:#5979ac;font-variant-numeric:tabular-nums}footer{color:#556979;font-size:.84em;margin-top:1.6em}table{border-collapse:collapse;width:100%;text-align:center}th,td{padding:.25em;border-bottom:1px solid #cedde6}th{background:#ecf5fa}@page{size:A4;margin:16mm 15mm}@media print{*{print-color-adjust:exact;-webkit-print-color-adjust:exact}body{font-size:11pt;background:white;line-height:1.58}section{margin:0;padding:0;break-before:page}section:first-child{break-before:auto}pre{font-size:9.2pt;padding:10px;line-height:1.55}}</style>
+<section><small>01 / 04　　FIGURE 3(g)　｜　只看一条黄绿色曲线</small><h1>EFP 拟合，究竟在拟合什么？</h1><aside><b>先说结论：</b>不拟合图上的阶梯线。每个喷注是一条样本，输入是它的 EFP 数值，输出是一个物理量。用训练样本学出一组系数，再把测试预测放进箱子，才有图上的线。</aside><p>只看 QCD 喷注，目标选 τ₂₁，最大边数选 3。这样只需看懂 12 个特征和一个截距。下文深蓝代码带行号的部分对应随附的 efp_fit.py；无行号的部分用于解释数学等价式。</p>
+<h3>先算一个特征：一条边对应什么？</h3><p>一个喷注有 M 个组分。每个组分给出横动量 pT、快度 y 和方位角 φ。定义权重 zᵢ = pTᵢ / Σⱼ pTⱼ，所有权重加起来为 1。矩阵 D 的元素是两粒子在快度和方位角平面上的距离，角差要跨越 ±π 边界取短弧。</p>
+<pre>z, D = self.measure.evaluate(data)   # 正式引擎得到 (M,) 和 (M,M)
+single = z @ D @ z                  # 单边图的等价写法，结果是标量</pre>
+<p><b>@ 是矩阵乘法。</b>先用 D @ z 求每个粒子到其他粒子的加权距离，再用 z 加权求和。展开就是 Σᵢ Σⱼ zᵢ zⱼ Dᵢⱼ。例：两个粒子的权重为 0.6 和 0.4，距离为 0.3。两种顺序各计一次，结果为 0.144。对角线距离为零。</p><p>两条平行边就把 D 换成 <code>D * D</code>，即每个距离单独平方。若是两条边串联的三顶点路径，先算 <code>v = D @ z</code>，再算 <code>z @ (v * v)</code>。同为两条边，拓扑不同，得到不同的特征。</p>
+<h3>从一张图到一行 X</h3><p>图的顶点提供 z，边提供 D，枚举粒子编号后求和。正式引擎把重复的部分只算一次。例如上面的 v 就能复用。这一步没有训练，也没有读 τ₂₁。不同粒子数的喷注最后都有同样长的一行特征。</p><div><b>答辩说法：</b>图定义了特征怎么计算，训练决定每个特征乘什么系数。对粒子坐标可以很非线性，对待估系数仍然是线性的。</div><footer>对应正式源码：src/features.py 115–148、186–222。演示直接读取已算好的 EFP，不重新做粒子模拟。</footer></section>
+<section><small>02 / 04　　训练样本　｜　X 和 y 怎么配对</small><h2>第一步：挑列、算目标、选行</h2><h3>挑列：不能直接拿前 12 列</h3><pre><i>8</i> graphs = json.loads(Path('configs/graphs.json').read_text())
+<i>9</i> degree = np.array([g['d'] for g in graphs])
+<i>10</i> cols = np.flatnonzero((degree > 0) &amp; (degree &lt;= 3))</pre><p>每张图的 <code>d</code> 是边数，重边也计入。布尔条件选出 1 至 3 条边，<code>flatnonzero</code> 把条件转成列号。零阶特征恒为 1，由模型截距代替。正式图目录下，12 列的实际编号是：</p><div><code>1, 2, 3, 8, 9, 20, 31, 42, 490, 491, 502, 538</code><br>列号从 0 开始。非连通图也能是低阶图，因此按位置截前 12 列会漏图、错列。</div>
+<h3>算目标：给每条特征行配上真值</h3><pre><i>13</i> X = np.concatenate([np.load(p, mmap_mode='r')[:, cols]
+<i>14</i>                     for p in sorted(Path('features/qcd').glob('[0-9]*.npy'))])
+<i>15</i> ratios = []
+<i>16</i> for p in sorted(Path('data/qcd').glob('[0-9]*.npz')):
+<i>17</i>     with np.load(p) as jets:
+<i>18</i>         t1, t2 = jets['tau1'], jets['tau2']
+<i>19</i>         ratios.append(np.divide(t2, t1, out=np.full_like(t1, np.nan), where=t1 > 0))
+<i>20</i> y = np.concatenate(ratios)</pre><p><code>[:, cols]</code> 保留所有喷注，只取选中的图。<code>concatenate</code> 按片号把行接起来，得到 X 的形状 (200000, 12)。对应的 y 是长度 200000 的一维数组。代码里的 y 是回归目标，不是上一页的快度。</p><p>τ₁ 和 τ₂ 分别量化组分到一个轴、两个轴的加权距离。这里先用真值构造 y = τ₂ / τ₁，再拟合 y。<code>where</code> 限制除法只在正分母处发生，其余位置保留 NaN，不能当成零。</p>
+<h3>选行：X 和 y 必须使用同一组下标</h3><pre><i>23</i> with np.load('data/qcd/split.npz') as split:
+<i>24</i>     train, test = split['train'], split['test']
+<i>25</i> train = train[np.isfinite(y[train])]
+<i>26</i> test = test[np.isfinite(y[test])]
+<i>27</i> X_train, y_train = X[train], y[train]
+<i>28</i> X_test, y_test = X[test], y[test]</pre><p>本例训练矩阵为 150000 × 12，测试矩阵为 50000 × 12。<code>train</code> 和 <code>test</code> 存放行号。若只打乱 X 不打乱 y，矩阵形状依然正确，但粒子与真值已不对应。</p><footer>对应正式源码：src/analyze.py 34–41、53–63、65–103、189–204。正式程序用 np.ix_(rows, cols) 同时取行和列。</footer></section>
+<section><small>03 / 04　　核心　｜　真正学习参数的只有 fit</small><h2>第二步：训练一次，预测五万次</h2><pre><i>31</i> model = LinearRegression(fit_intercept=True).fit(X_train, y_train)
+<i>32</i> pred = model.predict(X_test)
+<i>33</i> first = model.intercept_ + X_test[0] @ model.coef_</pre><h3>第 31 行：fit 到底求出了什么？</h3><p>为每个喷注写一个方程：ŷ = b + x₁w₁ + … + x₁₂w₁₂。所有喷注共用同一组 w 和 b。训练时已知 15 万行 X 和相应真值 y，未知量只有 12 个权重和一个截距。</p><div><b>最小二乘：</b>选择 w 和 b，使训练集上 Σᵢ [yᵢ − (b + Xᵢ·w)]² 最小。<br>先减去训练集各列均值求斜率，再由 b = ȳ − x̄·w 恢复截距。</div><p><code>LinearRegression</code> 建立无正则线性模型。<code>fit_intercept=True</code> 允许常数偏移。<code>.fit()</code> 使用稠密最小二乘求解，不迭代训练神经网络。此时还没有用到测试真值。主程序额外用 QR 和 SVD 核对，教学版只保留主解。</p>
+<h3>第 32 行：predict 为什么只需要 X_test？</h3><p>参数已经确定。把 (50000, 12) 的矩阵与长度为 12 的 <code>model.coef_</code> 相乘，再给每行加同一个 <code>model.intercept_</code>。得到 50000 个预测数。这里预测的是连续量，不是概率，没有强制裁到 [0, 1]。</p>
+<h3>第 33 行：拿第一条测试喷注手算</h3><p>该喷注有 27 个组分。第一列是单边图。以下均为本次三阶教学复算的实测数值，展示时取近似值。</p><div>截距 b = 1.05014435<br>第一个特征 × 权重 = 0.03197204 × (−6.70356102) ≈ −0.21432653<br>其他 11 项的和 ≈ 0.04001899<br><b>预测 = 1.05014435 − 0.21432653 + 0.04001899 ≈ 0.87583681</b><br>真值 = 0.76317865　→　残差 = 预测 − 真值 ≈ +0.11265816</div><aside><b>常见追问：</b>第一个权重为负，能否说单边图越大，真实 τ₂₁ 就一定越小？不能。它描述的是模型中其他列固定时的斜率。不同图的值往往一起变化，单个系数不是因果关系。</aside><footer>对应正式源码：src/analyze.py 119–125、189–220。正式版多目标时系数按目标分行，预测写为 X_test @ coef_.T + intercept_。</footer></section>
+<section><small>04 / 04　　评估　｜　从预测数值回到图 (g)</small><h2>第三步：相关系数和阶梯线分开计算</h2><pre><i>36</i> lo, hi = np.quantile(pred, [0.05, 0.95])
+<i>37</i> keep = (pred >= lo) &amp; (pred &lt;= hi)
+<i>38</i> r_full = np.corrcoef(y_test, pred)[0, 1]
+<i>39</i> r_trim = np.corrcoef(y_test[keep], pred[keep])[0, 1]
+<i>40</i> edges = np.array(json.loads(Path('configs/bins.json').read_text())['g'])
+<i>41</i> counts = np.histogram(pred, bins=edges)[0]
+<i>42</i> density = counts / len(pred) / np.diff(edges)</pre><h3>第 36–39 行：逐个喷注比对</h3><p><code>np.corrcoef</code> 给出 2 × 2 相关矩阵，取 [0, 1] 得真值与预测的 Pearson 相关。先按预测分位找范围，再用同一个 keep 取两端，不能各自裁掉 10%。本例全部 50000 对得到 0.795912，中间 45000 对得到 0.761708。截尾不保证相关变大。</p>
+<h3>第 40–42 行：只数每个区间有多少预测</h3><p>传给 <code>histogram</code> 的是 <code>pred</code>，不是 <code>pred[keep]</code>。横坐标是 τ₂₁，纵坐标是箱内条数除以全部有效测试数，再除以箱宽。本例 49512 条在箱内，488 条在箱外。最高箱编号 18，高度约 3.09039。高度不是概率，乘箱宽才是概率。</p><pre>ax.stairs(density, edges)   # 把 49 个高度与 50 个边界画成阶梯</pre>
+<h3>把三阶改成七阶，改变了什么？</h3><table><tr><th>QCD · τ₂₁</th><th>非常数列</th><th>首条预测</th><th>全量 r</th><th>截尾 r</th></tr><tr><td>d ≤ 3</td><td>12</td><td>0.875837</td><td>0.795912</td><td>0.761708</td></tr><tr><td>d ≤ 6</td><td>313</td><td>0.855803</td><td>0.903131</td><td>0.887413</td></tr><tr><td>d ≤ 7</td><td>999</td><td>0.848330</td><td>0.916410</td><td>0.904725</td></tr></table><p>表取正式结果。保持测试行和真值不变，增加允许使用的图，再重新估计所有系数。高阶模型不是在旧预测上简单加几项。这个例子相关提高，但更大模型并不保证每条测试预测都更准。</p><aside><b>一句话收尾：</b>每个喷注先算 EFP，再用训练好的权重做点积，最后按测试预测计数。拟合对象是逐喷注的物理量，阶梯线只是预测分布的展示。</aside><footer>现场复算 · 完整项目根目录，PowerShell：<br><code>. ./env/local.ps1</code>　然后执行　<code>&amp; $py teaching/efp_fit.py</code><br>只读正式数据；不保存新模型。正式统计见 results/panel_status_final.csv 的 g 行。绘图见 src/plot.py 23–40、115–117。</footer></section>

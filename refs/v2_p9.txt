@@ -1,0 +1,14 @@
+Degree
+Connected Multigraphs
+d = 0
+d = 1
+d = 2
+d = 3
+d = 4
+d = 5
+Table 3: All non-isomorphic, loopless, connected multigraphs organized by the total number
+of edges d, up to d = 5, sorted by their number of vertices N. Note that for a ﬁxed number of
+edges d, the total number of multigraphs (connected or not) is ﬁnite. These graphs correspond
+to the d ≤5 prime EFPs counted in Table 2a. Image ﬁles for all of the prime EFP multigraphs
+up to d = 7 are available here.
+– 8 –

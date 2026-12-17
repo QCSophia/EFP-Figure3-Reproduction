@@ -1,0 +1,70 @@
+Observable
+Properties
+mJ/pT,J
+Scaled jet mass
+No Taylor expansion about zero energy limit
+λ(α=1/2)
+Les Houches Angularity
+No analytic relationship beyond even integer α
+τ (β=1)
+2
+2-subjettiness
+Algorithmically deﬁned IRC-safe observable
+τ (β=1)
+21
+N-subjettiness ratio
+Sudakov safe, safe for two-prong kinematics
+τ (β=1)
+32
+N-subjettiness ratio
+Sudakov safe, safe for three-prong kinematics
+M
+Particle multiplicity
+IRC unsafe
+Table 5: The six substructure observables used as targets for linear regression, listed with
+relevant properties. The ﬁrst three are IRC safe, the next two are Sudakov safe in general
+(and IRC safe in the noted regions of phase space), and particle multiplicity is IRC unsafe.
+The Les Houches Angularity [124, 125] is calculated with respect to the pT -weighted centroid
+axis in Eq. (2.12), and the N-subjettiness observables [54, 55] are calculated using kT axes.
+squares regression to ﬁnd a suitable set of coeﬃcients w∗:
+w∗= arg min
+w
+
+
+
+X
+J∈jets
+ 
+O(J) −
+X
+G∈G
+wG EFPG(J)
+!2
+
+,
+(5.3)
+where O(J) is the value of the observable and EFPG(J) the value of the EFP given by
+multigraph G on jet J. There are possible modiﬁcations to Eq. (5.3) which introduce penalties
+proportional to ∥w∥1 or ∥w∥2
+2 where ∥· ∥1 is the 1-norm and ∥· ∥2 is the 2-norm. The ﬁrst of
+these choices, referred to as lasso regression [121], may be particularly interesting because of
+the variable selection behavior of this model, which would aid in selecting the most important
+EFPs to approximate a particular observable. We leave such investigation to future work.
+See Ref. [122] for a review of linear models for regression.
+We use the LinearRegression class of the scikit-learn python module [123] to imple-
+ment Eq. (5.3) with no regularization on the samples described in Sec. 5.2. In general, the
+smallest possible regularization which prevents overﬁtting (if any) should be used. Because
+of the linear nature of linear regression and the analytic tractability of Eq. (5.3), the w∗
+corresponding to the global minimum of the squared loss function can be found eﬃciently
+using convex optimization techniques.
+Such techniques include closed-form solutions or
+convergent iterative methods.
+As targets for the regression, we consider the six jet observables in Table 5 to highlight
+some interesting test cases. As our measure of the success of the regression, we use a variant
+of the correlation coeﬃcient between the true and predicted observables that is less sensitive
+to outliers than the unadulterated correlation coeﬃcient. When evaluating the trained linear
+model on the test set, only test samples with predicted values within the 5th and 95th
+percentiles of the predictions are included. In the contexts considered in this paper, narrowing
+this percentile range lowers the correlation coeﬃcient and widening the range out toward all
+of the test set increases the correlation coeﬃcient. The qualitative nature of the results are
+– 29 –

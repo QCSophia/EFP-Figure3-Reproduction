@@ -1,0 +1,5 @@
+{
+  "generator": "Pythia 8.226",
+  "fastjet": "FastJet 3.3.0",
+  "contrib": "fjcontrib 1.045 / Nsubjettiness 2.2.5"
+}

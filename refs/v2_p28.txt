@@ -1,0 +1,44 @@
+Table 4a shows the number of EFPs listed by degree d and VE complexity χ (with respect
+to the heuristics used in our implementation), and Table 4b further breaks up the EFP counts
+by N. Fig. 1 shows the time to compute the average d ≤7 EFP as a function of multiplicity
+M for diﬀerent VE complexity χ. Finally, we note that though VE often provides a signiﬁcant
+speedup over the naive algorithm, there may be even faster ways of computing the EFPs.8
+5
+Linear regression with jet observables
+Regression, classiﬁcation, and generation are three dominant machine learning paradigms.
+Machine learning applications in collider physics have been largely focused on classiﬁcation
+(e.g. jet tagging) [65–73] with recent developments in regression [113] and generation [114,
+115]. For a more complete review of modern machine learning techniques in jet substructure,
+see Ref. [48]. The lack of established regression problems in jet physics is due in part to
+the diﬃculty of theoretically probing multivariate combinations as well as the challenges
+associated with extracting physics information from trained regressions models.
+In this section, we show that the linearity of the energy ﬂow basis mitigates many
+of these problems, providing a natural regression framework using simple linear models,
+probing the learned observable combinations, and gaining insight into the physics of the
+target observables. Since regression requires training samples, we observe how the regression
+performance compares on jets with three characteristic phase-space conﬁgurations: one-prong
+QCD jets, two-prong boosted W jets, and three-prong boosted top jets.
+We use linear
+regression to demonstrate convergence of the energy ﬂow basis on IRC-safe observables, while
+illustrating their less-performant behavior for non-IRC-safe observables.
+5.1
+Linear models with the energy ﬂow basis
+Linear models assume a linear relationship between the input and target variables, making
+them the natural choice for (machine) learning with the energy ﬂow basis for both regression
+and classiﬁcation. A linear model M with EFPs as the inputs is deﬁned by a ﬁnite set G of
+multigraphs and numerical coeﬃcients w = {wG}G∈G:
+M =
+X
+G∈G
+wG EFPG.
+(5.1)
+The fundamental relationship between EFPs, linear models, and IRC-safe observables is
+highlighted by comparing Eq. (5.1) to Eq. (1.5), where the linear model M in Eq. (5.1)
+takes the place of the IRC-safe observable S in Eq. (1.5). Because the EFPs are a complete
+linear basis, M is capable of approximating any S for a suﬃciently large set of EFPs.
+The linear structure of Eq. (5.1) allows for an avenue to “open the box” and interpret
+the learned coeﬃcients as deﬁning a unique multiparticle correlator for each N. To see this,
+8At the risk of burying the lede in a footnote, we have found that with certain choices of the angular
+measure, it is possible to compute all EFPs in O(M). We leave a further exploration of these interesting
+special cases to future work.
+– 27 –

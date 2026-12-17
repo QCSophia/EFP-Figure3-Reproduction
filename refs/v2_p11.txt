@@ -1,0 +1,66 @@
+the rapidity and azimuthal directions separately:
+Hadronic Two-Dimensional
+zi = pT,i
+pT,J
+,
+pT,J ≡
+M
+X
+i=1
+pT,i,
+θij = ∆yij or ∆φij,
+(2.5)
+where each line on the multigraph now has an additional decoration to indicate whether it
+corresponds to ∆y or ∆φ.
+We emphasize that the choice of measure is not unique, though it is constrained by
+the IRC-safety arguments in Sec. 3. For example, IRC safety requires that the energy-like
+quantities appear linearly in zi. For the default measures, the angular exponent β can take
+on any positive value and still be consistent with IRC safety. Depending on the context,
+diﬀerent choices of β can lead to faster or slower convergence of the EFP expansion, with
+β < 1 emphasizing smaller values of θij and β > 1 emphasizing larger values of θij. For
+special choices of zi and θij, some EFPs may be linearly related, a point we return to brieﬂy
+in Sec. 4.1.
+2.3
+Relation to existing substructure observables
+Many familiar jet observables can be nicely interpreted in the energy ﬂow basis. When an
+observable can be written as a simple expression in terms of particle four-momenta or in terms
+of energies and angles, the energy ﬂow decomposition can often be performed exactly. Some
+of the most well-known observables, such as jet mass and energy correlation functions, are
+exactly ﬁnite linear combinations of EFPs (with appropriate choice of measure), which one
+might expect since they also correspond to natural C-correlators. Unless otherwise speciﬁed,
+the analysis below uses the default hadronic measure in Eq. (2.4) with β = 1 and treats all
+particles as massless.2
+2.3.1
+Jet mass
+Jet mass is most basic jet substructure observable, and not surprisingly, it has a nice expansion
+in the energy ﬂow basis. In particular, the squared jet mass divided by the jet energy squared
+is an exact N = 2 EFP using the e+e−measure in Eq. (2.3) with β = 1:
+e+e−:
+m2
+J
+E2
+J
+= 1
+2
+M
+X
+i1=1
+M
+X
+i2=1
+zi1zi2
+ 
+2 pµ
+i1pi2µ
+Ei1Ei2
+!
+= 1
+2 ×
+.
+(2.6)
+Note that mass is exactly an EFP for any β = 2/N measure choice.
+2A proper treatment of non-zero particle masses would require an additional expansion in the velocities
+of the particles (see related discussion in Refs. [97, 98]). To avoid these complications, one can interpret all
+particles as being massless in the E-scheme [97], i.e. pµ
+rescaled = E (1, ˆp) with ˆp =⃗p/|⃗p|.
+– 10 –

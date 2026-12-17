@@ -1,0 +1,70 @@
+Energy Flow Polynomials
+-1.5
+-1.0
+-0.5
+0.0
+0.5
+1.0
+1.5
+Learned Coeﬃcient
+W Jets: Ang. α = 2
+Pythia 8.226, √s = 13 TeV
+R = 0.8, pT ∈[500, 550] GeV
+EFP β = 1, d ≤7
+(a)
+Energy Flow Polynomials
+-1.5
+-1.0
+-0.5
+0.0
+0.5
+1.0
+1.5
+Learned Coeﬃcient
+W Jets: Ang. α = 4
+Pythia 8.226, √s = 13 TeV
+R = 0.8, pT ∈[500, 550] GeV
+EFP β = 1, d ≤7
+(b)
+Energy Flow Polynomials
+-1.5
+-1.0
+-0.5
+0.0
+0.5
+1.0
+1.5
+Learned Coeﬃcient
+W Jets: Ang. α = 6
+Pythia 8.226, √s = 13 TeV
+R = 0.8, pT ∈[500, 550] GeV
+EFP β = 1, d ≤7
+(c)
+Figure 4: The linear combinations of EFPs learned by linear regression for even-α angular-
+ities with the W jet samples. Shown are (a) α = 2, (b) α = 4, and (c) α = 6. All but the
+highlighted EFP coeﬃcients are learned to be near zero. The EFPs corresponding to those
+non-zero coeﬃcients are illustrated directly on the ﬁgure. The learned linear coeﬃcients are
+exactly those predicted analytically in Eqs. (2.14), (2.15), and (2.16). The same behavior is
+found with the QCD and top jet samples.
+the safety of the observable and the quality of the regression with EFPs.
+As a ﬁnal cross check of the regression, we can use the linear model in Eq. (5.1) to conﬁrm
+some of the analytic results of Sec. 2.3. Speciﬁcally, we perform a linear regression with the
+target observable being the even-α angularities with respect to the pT -weighted centroid axis.
+These were shown to be non-trivial linear combinations of EFPs in Sec. 2.3.3. Regressing onto
+λ(2), λ(4), and λ(6), the linear model learned the observables with eﬀectively 100% accuracy
+and the learned linear combination was exactly that predicted by Eqs. (2.14), (2.15), and
+(2.16), up to a precision of 10−6. Fig. 4 shows the learned linear combinations of EFPs for
+the W jet sample.
+6
+Linear jet tagging
+We now apply the energy ﬂow basis to three representative jet tagging problems—light-
+quark/gluon classiﬁcation, W tagging, and top tagging—providing a broad set of contexts in
+which to study the EFPs. Since the energy ﬂow basis is linear, we can (in principle) access the
+optimal IRC-safe observable for jet tagging by training a linear classiﬁer for this problem. As
+mentioned in Sec. 5.3, one beneﬁt of linear models, in addition to their inherent simplicity, is
+that they are typically convex problems which can be solved exactly or with gradient descent
+to a global minimum. See Ref. [122] for a review of linear models for classiﬁcation.
+A (binary) linear classiﬁer learns a vector w∗that deﬁnes a hyperplane orthogonal to the
+vector. A bias term, which can be related to the distance of this hyperplane from the origin,
+sets the location of the decision boundary, which is the hyperplane translated away from the
+– 32 –

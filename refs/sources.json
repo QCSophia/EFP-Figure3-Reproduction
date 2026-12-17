@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-16",
+  "project": "EFP_Fig3",
+  "scope": "仅为核查时快照；本地文件为实际 SHA-256，排除数据集只记官方元数据，未下载或验证数据字节。",
+  "local": {
+    "python": "3.12.14 (main, Sep 24 2026, 17:57:31) [MSC v.1944 64 bit (AMD64)]",
+    "pymupdf": "2.2",
+    "energyflow": "1.4.0",
+    "sha256": {
+      "refs/EFP_Figure3_DSH.md": "7c2442abbb7774c53cab19931e6b8419f3518186b89e27b8cc261da8229fb495",
+      "configs/interface.md": "999bee8c8aaa43229bc2a8f19e91b1bb3662376074a75ea61a0738b90668c97a",
+      "refs/1712.07124v2.pdf": "ca522763c0da1105123ed136eb9229a3c3ebf26bcadb862c1bd000bb1c906ad3",
+      "configs/qcd.cmnd": "ea727c6fbf3d213323eb1cd85a3e16156f9edf80958b98d26da213269fe2b939",
+      "configs/w.cmnd": "2269175da0bf303c460070e45c4fc7e0fc7d500b422f86a87463807896a64b7a",
+      "configs/top.cmnd": "a6607298dfb9635e2505131f6c8db77df0f30dc01531c0c99bcb1a463ebff466",
+      "env/venv/Lib/site-packages/energyflow/measure.py": "c58fc3076cfde9cebea214ad099302530ee0264d343016bbd79be7ee52da0be8",
+      "env/build/fastjet-3.3.0/src/JetDefinition.cc": "6e0d23e3c9625dfa3119635295edc17365d10e2a51778b8af6d98eee41ad6196",
+      "env/build/fastjet-3.3.0/include/fastjet/Selector.hh": "a9fdb98c29ef44c01a1f2e1db12532a66783e57657f856fdff3edea611a4b6a8",
+      "env/build/fjcontrib-1.045/Nsubjettiness/AxesDefinition.hh": "2543d12e1dff9d8d971076d7252f4eb59c27631dc0ef97bf5cdb2f45de27c58d",
+      "env/build/fjcontrib-1.045/Nsubjettiness/MeasureDefinition.hh": "9c15ce135392c69f957e29275e1b5052a529fed8c1e1843a17224e8f17041e28",
+      "env/build/fjcontrib-1.045/Nsubjettiness/MeasureDefinition.cc": "31a1637cc485f37f8f2c138b387f94e938499c2a4a20468cfc7828b284e879aa",
+      "env/build/fjcontrib-1.045/Nsubjettiness/VERSION": "d70d2ee05dbc865dc21adf1f62b252120b503925e0bae352256803db10275abc",
+      "env/build/releases-pythia8226/src/PhaseSpace.cc": "19f37d022d954e99cdfd7fa2798b9b382c92116487336c249a75fdb9470d1e74",
+      "env/build/releases-pythia8226/src/ProcessContainer.cc": "191a816decb7067249269df870ca7a9f98c143bb4b71bb46f3e1b55ed0ba3f6c",
+      "env/build/releases-pythia8226/share/Pythia8/xmldoc/PhaseSpaceCuts.xml": "345da3253a739b11ff32ec89e7628160425d72889e592be6f9bac396e3a91c39",
+      "env/build/releases-pythia8226/share/Pythia8/xmldoc/ElectroweakProcesses.xml": "3a45e5e0c97fc64ea0cb207340b731b6e34493aaa0dcddc9ded247aee3f13d35",
+      "env/build/releases-pythia8226/share/Pythia8/xmldoc/TopProcesses.xml": "6a05198159d63702c76870a9f1263284335e18525a71b9a82374fab2cc5740de",
+      "env/build/releases-pythia8226/share/Pythia8/xmldoc/QCDProcesses.xml": "a9bc54eeea0bd637d90480786ecc2594089ca60179eaf12b7c072fe36557c4ec",
+      "env/build/releases-pythia8226/share/Pythia8/xmldoc/ParticleData.xml": "59e1a71a5a9e2170ad77a170d3ee00982437a9d763c0d41c5bf31d4df9fca682",
+      "env/build/releases-pythia8226/share/Pythia8/xmldoc/ParticleDataScheme.xml": "065274e18ca429276f13f511f5be2818423541f2fa41d387531c945c0fcfe13a"
+    }
+  },
+  "exclude": [
+    {
+      "url": "https://zenodo.org/api/records/3164691",
+      "status": 200,
+      "doi": "10.5281/zenodo.3164691",
+      "title": "Pythia8 Quark and Gluon Jets for Energy Flow",
+      "version": "v1",
+      "publication_date": "2019-05-02",
+      "license": "cc-by-4.0",
+      "example": {
+        "name": "QG_jets.npz",
+        "bytes": 106689379,
+        "reported_checksum": "md5:f5d052f10a79c6e8b9382637aca0ef52"
+      },
+      "file_downloaded": false
+    },
+    {
+      "url": "https://zenodo.org/api/records/2664330",
+      "status": 200,
+      "doi": "10.5281/zenodo.3066475",
+      "title": "Herwig7.1 Quark and Gluon Jets",
+      "version": "v1",
+      "publication_date": "2019-05-03",
+      "license": "cc-by-4.0",
+      "example": {
+        "name": "QG_jets_herwig_withbc_3.npz",
+        "bytes": 100861157,
+        "reported_checksum": "md5:cd8c63195966bec92846fd085e696a24"
+      },
+      "file_downloaded": false
+    },
+    {
+      "url": "https://zenodo.org/api/records/2603256",
+      "status": 200,
+      "doi": "10.5281/zenodo.2603256",
+      "title": "Top Quark Tagging Reference Dataset",
+      "version": "v0 (2018_03_27)",
+      "publication_date": "2019-03-22",
+      "license": "cc-by-4.0",
+      "example": {
+        "name": "val.h5",
+        "bytes": 347378076,
+        "reported_checksum": "md5:dca4b7248027618f041f9baa86d360fc"
+      },
+      "file_downloaded": false
+    },
+    {
+      "url": "https://zenodo.org/api/records/16986897",
+      "status": 200,
+      "doi": "10.5281/zenodo.16986897",
+      "title": "Pythia8 and Herwig7 Boosted Top & QCD Jet datasets",
+      "version": null,
+      "publication_date": "2025-08-28",
+      "license": "cc-by-4.0",
+      "example": {
+        "name": "top_qcd_3.npz",
+        "bytes": 640800506,
+        "reported_checksum": "md5:3c1fcabe3eeb683cf62a61c293d00209"
+      },
+      "file_downloaded": false
+    }
+  ]
+}

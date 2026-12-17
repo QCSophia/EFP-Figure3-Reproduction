@@ -1,0 +1,20 @@
+MIT–CTP 4965
+Energy ﬂow polynomials:
+A complete linear basis for jet substructure
+Patrick T. Komiske, Eric M. Metodiev, Jesse Thaler
+Center for Theoretical Physics, Massachusetts Institute of Technology, Cambridge, MA 02139, USA
+E-mail: pkomiske@mit.edu, metodiev@mit.edu, jthaler@mit.edu
+Abstract:
+We introduce the energy ﬂow polynomials: a complete set of jet substructure
+observables which form a discrete linear basis for all infrared- and collinear-safe observables.
+Energy ﬂow polynomials are multiparticle energy correlators with speciﬁc angular structures
+that are a direct consequence of infrared and collinear safety. We establish a powerful graph-
+theoretic representation of the energy ﬂow polynomials which allows us to design eﬃcient
+algorithms for their computation. Many common jet observables are exact linear combinations
+of energy ﬂow polynomials, and we demonstrate the linear spanning nature of the energy ﬂow
+basis by performing regression for several common jet observables. Using linear classiﬁcation
+with energy ﬂow polynomials, we achieve excellent performance on three representative jet
+tagging problems: quark/gluon discrimination, boosted W tagging, and boosted top tagging.
+The energy ﬂow basis provides a systematic framework for complete investigations of jet
+substructure using linear methods.
+arXiv:1712.07124v2  [hep-ph]  3 Apr 2018

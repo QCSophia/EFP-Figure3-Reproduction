@@ -1,0 +1,56 @@
+to systematically determine a more eﬃcient order for performing nested sums. For instance,
+all tree graphs can be computed in O(M2) using VE. As an explicit example, consider an
+EFP with naive O(M6) scaling:
+=
+M
+X
+i1=1
+M
+X
+i2=1
+zi1zi2θi1i2
+ M
+X
+i3=1
+zi3θi1i3
+!2 M
+X
+i4=1
+zi4θi2i4
+!2
+.
+(1.4)
+The quantities in parentheses are computable in O(M2), since they are length M lists with
+each element a sum over M objects, making the overall expression in Eq. (1.4) computable in
+O(M2). The eﬃcient computation of the EFPs overcomes one of the main previous challenges
+in using higher-N multiparticle correlators in collider physics applications.1
+In Sec. 5, we perform numerical linear regression with EFPs for various jet observables.
+The linear spanning nature of the energy ﬂow basis means that any IRC-safe observable S
+can be linearly approximated by EFPs, which we write as:
+S ≃
+X
+G∈G
+sG EFPG,
+(1.5)
+for some ﬁnite set of multigraphs G and some real coeﬃcients sG. One might worry that the
+number of EFPs needed to achieve convergence could be intractably large. In practice, though,
+we ﬁnd that the required set of G needed for convergence is rather reasonable in a variety of
+jet contexts. While we ﬁnd excellent convergence for IRC-safe observables, regressing with
+IRC-unsafe observables does not work as well, demonstrating the importance of IRC safety
+for the energy ﬂow basis.
+In Sec. 6, we perform another test of Eq. (1.5) by using linear classiﬁcation with EFPs
+to distinguish signal from background jets.
+We consider three representative jet tagging
+problems: quark/gluon discrimination, boosted W tagging, and boosted top tagging. In this
+study, the observable appearing on the left-hand side of Eq. (1.5) is the optimal IRC-safe
+discriminant for the two classes of jets. Remarkably, linear classiﬁcation with EFPs performs
+comparably to multivariate machine learning techniques, such as jet images with convolutional
+neural networks (CNNs) [50, 63–66] or dense neural networks (DNNs) with a complete set
+of N-subjettiness observables [57]. Both the linear regression and classiﬁcation models have
+few or no hyperparameters, illustrating the power and simplicity of linear learning methods
+combined with our fully general linear basis for IRC-safe jet substructure.
+Our conclusions are presented in Sec. 7, where we highlight the relevance of the energy
+ﬂow basis to machine learning and discuss potential future applications and developments. A
+review of C-correlators and additional tagging plots are left to the appendices.
+1Sadly, fully-connected graphs, which correspond to the original ECFs [51], cannot be simpliﬁed using VE.
+– 4 –

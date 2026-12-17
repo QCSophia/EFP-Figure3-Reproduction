@@ -1,0 +1,171 @@
+0.0
+0.1
+0.2
+0.3
+0.4
+0.5
+mJ/pT J
+Cross-section (normalized)
+QCD Jets
+Pythia 8.226, √s = 13 TeV
+R = 0.8, pT ∈[500, 550] GeV
+EFP β = 1
+d ≤3
+d ≤6
+d ≤7
+Truth
+(a)
+0.0
+0.1
+0.2
+0.3
+0.4
+0.5
+mJ/pT J
+Cross-section (normalized)
+W Jets
+Pythia 8.226, √s = 13 TeV
+R = 0.8, pT ∈[500, 550] GeV
+EFP β = 1
+d ≤3
+d ≤6
+d ≤7
+Truth
+(b)
+0.0
+0.1
+0.2
+0.3
+0.4
+0.5
+mJ/pT J
+Cross-section (normalized)
+Top Jets
+Pythia 8.226, √s = 13 TeV
+R = 0.8, pT ∈[500, 550] GeV
+EFP β = 1
+d ≤3
+d ≤6
+d ≤7
+Truth
+(c)
+0.0
+0.1
+0.2
+0.3
+0.4
+τ (β=1)
+2
+Cross-section (normalized)
+QCD Jets
+Pythia 8.226, √s = 13 TeV
+R = 0.8, pT ∈[500, 550] GeV
+EFP β = 1
+d ≤3
+d ≤6
+d ≤7
+Truth
+(d)
+0.00
+0.05
+0.10
+0.15
+0.20
+0.25
+0.30
+τ (β=1)
+2
+Cross-section (normalized)
+W Jets
+Pythia 8.226, √s = 13 TeV
+R = 0.8, pT ∈[500, 550] GeV
+EFP β = 1
+d ≤3
+d ≤6
+d ≤7
+Truth
+(e)
+0.0
+0.1
+0.2
+0.3
+0.4
+τ (β=1)
+2
+Cross-section (normalized)
+Top Jets
+Pythia 8.226, √s = 13 TeV
+R = 0.8, pT ∈[500, 550] GeV
+EFP β = 1
+d ≤3
+d ≤6
+d ≤7
+Truth
+(f)
+0.0
+0.5
+1.0
+1.5
+τ (β=1)
+21
+Cross-section (normalized)
+QCD Jets
+Pythia 8.226, √s = 13 TeV
+R = 0.8, pT ∈[500, 550] GeV
+EFP β = 1
+d ≤3
+d ≤6
+d ≤7
+Truth
+(g)
+0.0
+0.2
+0.4
+0.6
+0.8
+1.0
+1.2
+τ (β=1)
+21
+Cross-section (normalized)
+W Jets
+Pythia 8.226, √s = 13 TeV
+R = 0.8, pT ∈[500, 550] GeV
+EFP β = 1
+d ≤3
+d ≤6
+d ≤7
+Truth
+(h)
+0.00
+0.25
+0.50
+0.75
+1.00
+1.25
+τ (β=1)
+21
+Cross-section (normalized)
+Top Jets
+Pythia 8.226, √s = 13 TeV
+R = 0.8, pT ∈[500, 550] GeV
+EFP β = 1
+d ≤3
+d ≤6
+d ≤7
+Truth
+(i)
+Figure 3: The distributions of true and predicted scaled jet mass (top), τ (β=1)
+2
+(middle),
+and τ (β=1)
+21
+(bottom) using linear regression with EFPs up to diﬀerent maximum degrees d on
+QCD jets (left), W jets (center), and top jets (right). Note the excellent agreement for the
+IRC-safe observables in the ﬁrst two rows. Observables in IRC-safe regions of phase space
+are shown with solid lines and those in IRC-unsafe regions are shown with dashed lines. The
+Sudakov-safe τ (β=1)
+21
+predicted distributions match the true distributions for jets typically with
+two or more prongs (W and top jets) better than for typically one-pronged (QCD) jets.
+– 31 –

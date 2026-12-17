@@ -1,0 +1,113 @@
+2
+3
+4
+5
+6
+7
+Max Degree of EFPs
+0.0
+0.2
+0.4
+0.6
+0.8
+1.0
+Corr. Coef. 5th −95th Percentile
+QCD Jets
+Pythia 8.226, √s = 13 TeV
+R = 0.8, pT ∈[500, 550] GeV
+EFP β = 1
+mJ/pT J
+λ(α=1/2)
+τ (β=1)
+2
+τ (β=1)
+21
+τ (β=1)
+32
+Mult.
+(a)
+2
+3
+4
+5
+6
+7
+Max Degree of EFPs
+0.0
+0.2
+0.4
+0.6
+0.8
+1.0
+Corr. Coef. 5th −95th Percentile
+W Jets
+Pythia 8.226, √s = 13 TeV
+R = 0.8, pT ∈[500, 550] GeV
+EFP β = 1
+mJ/pT J
+λ(α=1/2)
+τ (β=1)
+2
+τ (β=1)
+21
+τ (β=1)
+32
+Mult.
+(b)
+2
+3
+4
+5
+6
+7
+Max Degree of EFPs
+0.0
+0.2
+0.4
+0.6
+0.8
+1.0
+Corr. Coef. 5th −95th Percentile
+Top Jets
+Pythia 8.226, √s = 13 TeV
+R = 0.8, pT ∈[500, 550] GeV
+EFP β = 1
+mJ/pT J
+λ(α=1/2)
+τ (β=1)
+2
+τ (β=1)
+21
+τ (β=1)
+32
+Mult.
+(c)
+Figure 2: Correlation coeﬃcients between true and predicted values for the jet observables
+in Table 5, plotted as a function of maximum EFP degree. Shown are the (a) QCD dijet,
+(b) W jet, and (c) top jet samples, and as explained in the text, we restrict to predictions
+in the 5th–95th percentiles. Observables in IRC-safe regions of phase space are shown with
+solid lines and those in IRC-unsafe regions (including Sudakov-safe regions) are shown with
+dashed lines. The IRC-safe observables are all learned with correlation coeﬃcient above 0.98
+in all three cases by d = 7. Multiplicity (black triangles) sets the scale for the regression
+performance on IRC-unsafe observables. Note that τ21 has performance similar to the IRC-
+safe observables only when jets are characteristically two-pronged or higher (W and top jets),
+and similarly for τ32 when the jets are characteristically three-pronged (top jets).
+insensitive to the speciﬁc choice of percentile cutoﬀs. We perform this regression using EFPs
+of degree up to d for d from 2 to 7 on all three jet samples, with the results shown in Fig. 2.
+Histograms of the true and predicted distributions for a subset of these observables are shown
+in Fig. 3 for the three types of jets considered here.
+Since the learned coeﬃcients depend on the training set, in principle diﬀerent linear
+combinations may be learned to approximate the substructure observables in diﬀerent jet
+contexts. This stands in contrast to the analysis in Sec. 2.3, where many jet substructure
+observables were identiﬁed as exact linear combinations of EFPs, independent of the choice
+of inputs. The IRC-safe observables—mass, Les Houches angularity, and 2-subjettiness—are
+all learned with a correlation coeﬃcient above 0.98 in all three cases by d = 7.
+The IRC-unsafe multiplicity sets the scale of performance for observables that are not
+IRC safe. For the N-subjettiness ratios, the regression performance depends on whether the
+observable is IRC safe or only Sudakov safe [82, 83]. The ratio τ21 is only IRC safe for regions
+of phase space with two prongs or more (i.e. the W and top samples), and τ32 is only IRC safe
+for three prongs or more (i.e. just the top sample). In cases where the N-subjettiness ratio
+is IRC safe, the regression performs similarly to the other IRC-safe observables, whereas for
+the cases where the N-subjettiness ratio is only Sudakov safe, the regression performance is
+poor (even worse than for multiplicity). It is satisfying to see the expected behavior between
+– 30 –

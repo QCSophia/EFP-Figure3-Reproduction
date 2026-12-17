@@ -1,0 +1,78 @@
+For the hadronic measure in Eq. (2.4) with β = 1, there is an approximate equivalence
+with the squared jet mass divided by the jet (scalar) transverse momentum:
+Hadronic :
+m2
+J
+p2
+TJ
+=
+M
+X
+i1=1
+M
+X
+i2=1
+zi1zi2(cosh(∆yi1i2) −cos(∆φi1i2)) = 1
+2 ×
++ · · · .
+(2.7)
+Since the jet mass is not exactly rotationally symmetric in the rapidity-azimuth plane, the
+subleading terms in Eq. (2.7) are not fully encompassed by the simpliﬁed set of hadronic
+observables depending only on {∆y2
+ij + ∆φ2
+ij}, but could be fully encompassed by using an
+expansion in {∆yij, ∆φij} as in Eq. (2.5). For narrow jets, these higher-order terms in the
+expansion become less relevant since ∆yij, ∆φij ≪1.3
+2.3.2
+Energy correlation functions
+The ECFs are designed to be sensitive to N-prong jet substructure [51]. They can be written
+as a C-correlator, Eq. (1.3), with a particular choice of angular weighting function:
+f(β)
+N ({θij}) =
+Y
+i<j
+θβ
+ij,
+(2.8)
+where θij = (∆y2
+ij + ∆φ2
+ij)1/2. In terms of multigraphs, the ECFs correspond to complete
+graphs on N vertices:
+e(β)
+2
+=
+,
+e(β)
+3
+=
+,
+e(β)
+4
+=
+,
+(2.9)
+which are EFPs using the measure in Eq. (2.4) with exponent β.
+The ECFs have since been expanded to a more ﬂexible set of observables referred to as
+the ECFGs [52]. Letting min(m) indicate the m-th smallest element in a set, the ECFGs are
+also C-correlators with angular weighting function:
+vf(β)
+N ({θij}) =
+v
+Y
+m=1
+(m)
+min
+i<j {θβ
+ij}.
+(2.10)
+The ECFGs do not have an exact multigraph correspondence due to the presence of the min
+function, but are evidently closely related to the EFPs since they share a common energy
+structure. The min function itself can be approximated by polynomials in its arguments,
+3Alternatively, we could use a measure with θij =
+ 2 pµ
+i pjµ
+pT,ipT,j
+β/2
+, similar in spirit to the Conical Geometric
+measure of Ref. [99], to exactly recover the jet mass.
+– 11 –

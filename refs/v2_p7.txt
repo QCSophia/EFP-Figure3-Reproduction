@@ -1,0 +1,57 @@
+Multigraph
+Energy Flow Polynomial
+N :
+Number of vertices
+⇐⇒
+N-particle correlator
+d :
+Number of edges
+⇐⇒
+Degree of angular monomial
+χ :
+Treewidth + 1
+⇐⇒
+Optimal VE complexity O(Mχ)
+Chromatic number
+⇐⇒
+Minimum number of prongs to not vanish
+Connected
+⇐⇒
+Prime
+Disconnected
+⇐⇒
+Composite
+Table 1: Corresponding properties of multigraphs and EFPs.
+Since any labeling of the vertices gives an equivalent algebraic expression, we represent the
+graphs as unlabeled.
+The speciﬁcation that the EFPs are unique monomials translates
+into the requirement that the corresponding multigraphs are non-isomorphic. Versions of
+these multigraphs have previously appeared in the physics literature in the context of many-
+body conﬁgurations [90, 91], encoding all local scalar operators of a free theory [92], and in
+graphically depicting ECFs for jets [52, 93].
+Table 1 contains a summary of the correspondence between the properties of EFPs and
+multigraphs. The number of graph vertices N corresponds to the number of particle sums
+in the EFP, and the number of graph edges d corresponds to the degree of the EFP (i.e.
+the degree of the underlying angular monomial). The number of separated prongs for which
+an individual EFP is ﬁrst non-vanishing is the chromatic number of the graph: the smallest
+number of colors needed to color the vertices of the graph with no two adjacent vertices
+sharing a color. For computational reasons discussed further in Sec. 4, we also care about the
+treewidth of the graph, which is related to the computational complexity χ of an EFP. Also for
+computational reasons, we make a distinction between connected or prime multigraphs and
+disconnected or composite multigraphs; the value of a composite EFP is simply the product
+of the prime EFPs corresponding to its connected components.
+Because the EFP basis is inﬁnite, a suitable organization and truncation scheme is
+necessary to use the basis in practice.
+In this paper, we usually truncate by restricting
+to the set of all multigraphs with at most d edges. This is a natural choice because it corre-
+sponds to truncating the approximation of the angular function fN at degree d polynomials.
+Furthermore, this truncation results in a ﬁnite number of EFPs at each order of truncation,
+which is not true for truncation by the number of vertices.
+The number of multigraphs
+with exactly d edges is Sequence A050535 in the On-Line Encyclopedia of Integer Sequences
+(OEIS) [94, 95]; the number of connected multigraphs with exactly d edges is Sequence
+A076864 in the OEIS [94]. The numbers of EFPs in our truncation of the energy ﬂow basis
+are the partial sums of these sequences, which are listed in Table 2a up to d = 10. Table 2b
+tabulates the number of prime EFPs of degree d binned by N up to d = 10. Table 3 illustrates
+all connected multigraphs with d ≤5 edges.
+– 6 –

@@ -1,0 +1,61 @@
+2
+Energy ﬂow polynomials
+IRC-safe observables have long been of theoretical and experimental interest because ob-
+servables which lack IRC safety are not well deﬁned [78–81], or require additional care to
+calculate [82–86], in perturbative quantum chromodynamics (pQCD). More broadly, though,
+IRC safety is a simple and natural organizing principle for high-energy physics observables,
+since IRC-safe observables probe the high-energy structure of an event while being insensitive
+to low-energy and collinear modiﬁcations. IRC safety is also an important property experi-
+mentally as IRC-safe observables are more robust to noise and ﬁnite detector granularity.
+As argued in Refs. [74, 87–89], the C-correlators in Eq. (1.3) are a generic way to capture
+the IRC-safe structure of a jet, as long as one chooses an appropriate angular weighting
+function fN. Later in Sec. 3, we give an alternative proof that C-correlators span the space
+of IRC-safe observables and go on to give a systematic expansion for fN. This expansion
+results in the EFPs, which yield an (over)complete linear basis for IRC-safe observables. In
+this section, we highlight the basic features of the EFPs and their relationship to previous jet
+substructure observables.
+2.1
+The energy ﬂow basis
+One can think of the EFPs as C-correlators that make speciﬁc, discrete choices for the angular
+weighting function fN in Eq. (1.3). True to their name, EFPs have angular weighting functions
+that are polynomial in pairwise angular distances θij. The energy ﬂow basis is therefore all
+C-correlators with angular structures that are unique monomials in θij, meaning monomials
+that give algebraically diﬀerent expressions once the sums in Eq. (1.3) are performed. Since
+we intend to apply the energy ﬂow basis for jet substructure, we remove the dependence
+on the overall jet kinematics by normalizing the particle energies by the total jet energy,
+EJ ≡PM
+i=1 Ei, leading to the EFPs written in terms of the energy fractions zi ≡Ei/EJ as
+in Eq. (1.1).
+The uniqueness requirement on angular monomials can be better understood by devel-
+oping a correspondence between monomials in θij and multigraphs:
+Multigraph/EFP Correspondence. The set of loopless multigraphs on N vertices corre-
+sponds exactly to the set of angular monomials in {θikiℓ}k<ℓ∈{1,··· ,N}. Each edge (k, ℓ) in a
+multigraph is in one-to-one correspondence with a term θikiℓin an angular monomial; each
+vertex j in the multigraph corresponds to a factor of zij and summation over ij in the EFP:
+j ⇐⇒
+M
+X
+ij=1
+zij,
+k
+ℓ⇐⇒θikiℓ.
+(2.1)
+Using Eq. (2.1), the EFPs can be directly encoded by their corresponding multigraphs.
+For instance:
+=
+M
+X
+i1=1
+M
+X
+i2=1
+M
+X
+i3=1
+M
+X
+i4=1
+zi1zi2zi3zi4θi1i2θi2i3θ2
+i2i4θi3i4.
+(2.2)
+– 5 –

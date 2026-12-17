@@ -1,0 +1,61 @@
+partition the set G into subsets GN of graphs with N vertices. The sum in Eq. (5.1) can be
+broken into two sums, one over N and the other over all graphs in GN. The linear energy
+structure of the EFPs in Eq. (1.1) allows for the second sum to be pushed inside the product
+of energies onto the angular weighting function:
+M =
+Nmax
+X
+N=0
+M
+X
+i1=1
+· · ·
+M
+X
+iN=1
+zi1 · · · ziN
+
+X
+G∈GN
+wG
+Y
+(k,ℓ)∈G
+θikiℓ
+
+,
+(5.2)
+where Nmax is the maximum number of vertices of any graph in G. The quantity in parentheses
+in Eq. (5.2) may be though of as a single angular weighting function. The linear model written
+in this way reveals itself to be a sum of C-correlators (similar to Eq. (3.27)), one for each N,
+where the linear coeﬃcients within each GN parameterize the angular weighting function fN
+of that C-correlator. This arrangement of the learned parameters of the linear model into
+Nmax C-correlators contrasts sharply with the lack of a physical organization of parameters
+in nonlinear methods such as neural networks or boosted decision trees.
+5.2
+Event generation and EFP computation
+For the studies in this section and in Sec. 6, we generate events using Pythia 8.226 [116–
+118] with the default tunings and shower parameters at √s = 13 TeV. Hadronization and
+multiple parton interactions (i.e. underlying event) are included, and a 400 GeV parton-level
+pT cut is applied. For quark/gluon distribution, quark (signal) jets are generated through
+pp →qZ(→ν¯ν), and gluon (background) jets through pp →gZ(→ν¯ν), where only light-
+quarks (uds) appear in the quark sample. For W and top tagging, signal jets are generated
+through pp →W +W −(→hadrons) and pp →t¯t(→hadrons), respectively. For both W and
+top events, the background consists of QCD dijets.
+Final state, non-neutrino particles were made massless, keeping y, φ, and pT ﬁxed,9 and
+then were clustered with FastJet 3.3.0 [119] using the anti-kT algorithm [120] with a jet
+radius of R = 0.4 for quark/gluon samples and R = 0.8 for W and top samples (and the
+relevant dijet background). The hardest jet with rapidity |y| < 1.7 and 500 GeV ≤pT ≤550
+GeV was kept. For each type of sample, 200k jets were generated. For the regression models,
+75% were used for training and 25% for testing.
+For these events, all EFPs up to degree d ≤7 were computed in Python using our
+EnergyFlow module making use of NumPy’s einsum function. See Tables 2 and 4 for counts of
+EFPs tabulated by various properties such as N, d, and χ. Note that all but 4 of the 1000
+d ≤7 EFPs can be computed in O(M2) or O(M3) in the VE paradigm, making the set of
+EFPs with d ≤7 eﬃcient to compute.
+5.3
+Spanning substructure observables with linear regression
+We now consider the speciﬁc case of training linear models to approximate substructure
+observables with linear combinations of EFPs. For an arbitrary observable O, we use least-
+9Using massless inputs is not a requirement for using the EFPs, but for these initial EFP studies, we wanted
+to avoid the caveats associated with massive inputs for the validity of Sec. 3.
+– 28 –

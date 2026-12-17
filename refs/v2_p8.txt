@@ -1,0 +1,148 @@
+Maximum degree d
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+Prime EFPs
+A076864
+1
+1
+2
+5
+12
+33
+103
+333
+1 183
+4 442
+17 576
+Cumul.
+1
+2
+4
+9
+21
+54
+157
+490
+1 673
+6 115
+23 691
+All EFPs
+A050535
+1
+1
+3
+8
+23
+66
+212
+686
+2 389
+8 682
+33 160
+Cumul.
+1
+2
+5
+13
+36
+102
+314
+1 000
+3 389
+12 071
+45 231
+(a)
+d
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+N
+2
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+3
+1
+2
+3
+4
+6
+7
+9
+11
+13
+4
+2
+5
+11
+22
+37
+61
+95
+141
+5
+3
+11
+34
+85
+193
+396
+771
+6
+6
+29
+110
+348
+969
+2 445
+7
+11
+70
+339
+1 318
+4 457
+8
+23
+185
+1 067
+4 940
+9
+47
+479
+3 294
+10
+106
+1 279
+11
+235
+(b)
+Table 2: (a) The number of EFPs (prime and all) organized by degree d, for d up to 10.
+The cumulative rows tally the number of EFPs with degree at most d, i.e. the number of
+basis elements truncated at that d. While these sequences grow quickly, the total number
+of all basis elements is at most 1000 for d ≤7, which is computationally tractable. (b) The
+number of prime EFPs broken down by number of vertices N and number of edges d in the
+multigraph. All connected graphs (prime EFPs) for d up to 5 are shown explicitly in Table 3.
+– 7 –
