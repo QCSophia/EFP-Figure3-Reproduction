@@ -1,0 +1,37 @@
+{
+  "project": "EFP_Fig3",
+  "run": "r1",
+  "stages": {
+    "smoke": 100,
+    "bench": 1000,
+    "stability": 10000,
+    "formal": 200000
+  },
+  "keys": [
+    "qcd",
+    "w",
+    "top"
+  ],
+  "shard": 512,
+  "seed_start": [
+    102100001,
+    307100001,
+    601100001
+  ],
+  "stage_interval": 100000,
+  "split_seed": 71207124,
+  "development_split_seeds": [
+    71207121,
+    71207122,
+    71207123
+  ],
+  "audit_per_shard": 1,
+  "soft_bytes": 25000000000,
+  "hard_bytes": 60000000000,
+  "memory_bytes": 24000000000,
+  "minimum_system_free": 2400000000,
+  "mass_norm": "scalar_pt",
+  "tau_norm": "scalar_pt",
+  "beta": 1,
+  "kappa": 1
+}

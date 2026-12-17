@@ -1,0 +1,18 @@
+! pp at 13 TeV, default tune and showers. Seed supplied by generate.cc.
+Beams:idA = 2212
+Beams:idB = 2212
+Beams:eCM = 13000.
+PartonLevel:MPI = on
+HadronLevel:all = on
+HadronLevel:Hadronize = on
+PhaseSpace:pTHatMin = 400.
+! Preserve unit weights even on a cross-section maximum violation.
+PhaseSpace:increaseMaximum = on
+PhaseSpace:showViolation = on
+! Show the first hard process, not the full shower record.
+Next:numberShowProcess = 1
+Next:numberShowEvent = 0
+WeakDoubleBoson:ffbar2WW = on
+! Apply to W+ and W-; keep the six two-quark modes only.
+24:onMode = off
+24:onIfAny = 1 2 3 4 5

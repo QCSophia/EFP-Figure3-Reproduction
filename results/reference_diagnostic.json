@@ -1,0 +1,64 @@
+{
+  "analysis": "9d7bda2b5cb1dd615725f073ea71edbf69dbec1e30377bd388fcfd740435c556",
+  "note": "After freeze. Published Truth inferred approximately over visible bins; local CDF uses all 50000. Edge gap is NOT a two-sample KS, not an acceptance threshold. No changes to r1.",
+  "panels": {
+    "a": {
+      "edge_gap_r1": 0.028478296658996927,
+      "local_full_median": 0.1308884530847641,
+      "median_ratio": 1.0406354854024802,
+      "reference_visible_median_estimate": 0.13620716890944323
+    },
+    "b": {
+      "edge_gap_r1": 0.029496016564395933,
+      "local_full_median": 0.15905035267378886,
+      "median_ratio": 1.0072781708933272,
+      "reference_visible_median_estimate": 0.16020794832119264
+    },
+    "c": {
+      "edge_gap_r1": 0.09111174893541996,
+      "local_full_median": 0.30479979308799854,
+      "median_ratio": 1.0115252693748915,
+      "reference_visible_median_estimate": 0.3083126928087489
+    },
+    "d": {
+      "edge_gap_if_tau_divided_by_R": 0.020838948907140997,
+      "edge_gap_r1": 0.15789933904689624,
+      "local_full_median": 0.044129940693678496,
+      "median_ratio": 1.2904769787870296,
+      "reference_visible_median_estimate": 0.05694867254042902
+    },
+    "e": {
+      "edge_gap_if_tau_divided_by_R": 0.01563837960344827,
+      "edge_gap_r1": 0.17943964107027166,
+      "local_full_median": 0.03511528213668205,
+      "median_ratio": 1.2763251171283005,
+      "reference_visible_median_estimate": 0.04481851658609404
+    },
+    "f": {
+      "edge_gap_if_tau_divided_by_R": 0.014220304639350978,
+      "edge_gap_r1": 0.24883974948160437,
+      "local_full_median": 0.11821879970350876,
+      "median_ratio": 1.223436296353298,
+      "reference_visible_median_estimate": 0.14463317046859314
+    },
+    "g": {
+      "edge_gap_r1": 0.010260114229483919,
+      "local_full_median": 0.647627946743325,
+      "median_ratio": 0.9903062675795302,
+      "reference_visible_median_estimate": 0.641350014719577
+    },
+    "h": {
+      "edge_gap_r1": 0.02163945868736905,
+      "local_full_median": 0.31269232474588277,
+      "median_ratio": 1.032739142466621,
+      "reference_visible_median_estimate": 0.32292960331395715
+    },
+    "i": {
+      "edge_gap_r1": 0.009259014549762967,
+      "local_full_median": 0.4764173959494547,
+      "median_ratio": 1.001185487631034,
+      "reference_visible_median_estimate": 0.4769821828795622
+    }
+  },
+  "source": "ca522763c0da1105123ed136eb9229a3c3ebf26bcadb862c1bd000bb1c906ad3"
+}

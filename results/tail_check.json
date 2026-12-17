@@ -1,0 +1,813 @@
+{
+  "source": "a7afe1618c437d70f31d009a8ab7f7dcb0f92d920c56057c23bfe48eaa1d3520",
+  "scope": "Descriptive only; no threshold or fit changes",
+  "samples": {
+    "qcd": {
+      "a": {
+        "train_min_tau1": 0.0011773399386793408,
+        "train_max_mass": 310.66351412924007,
+        "test_min_tau1": 0.0007318454756874282,
+        "d3": {
+          "worst_id": "102400126000001970",
+          "worst_row": 64286,
+          "columns": 12,
+          "univariate_train_ranges_exceeded": 0,
+          "empirical_train_cdf": {
+            "tau1": 0.9997333333333334,
+            "tau2": 0.9776533333333334,
+            "mass_over_S": 0.9998133333333333,
+            "mass": 0.9997466666666667,
+            "multiplicity": 0.92134
+          },
+          "abs_terms_sum": 5.496185775923153,
+          "sse_worst_jet_fraction": 0.0018632365294104028,
+          "sse_above_p99_abs_error_fraction": 0.191634271264878,
+          "lower_than_zero": 0,
+          "higher_than_true_max": 0,
+          "max_abs_error": 0.03447641620801628,
+          "abs_error_q50_q95_q99": [
+            0.0017087190900871435,
+            0.007385189569095915,
+            0.012455309597704585
+          ],
+          "pred_min_max": [
+            0.03505894621020293,
+            0.500509334219314
+          ]
+        },
+        "d6": {
+          "worst_id": "102400058000003389",
+          "worst_row": 29641,
+          "columns": 313,
+          "univariate_train_ranges_exceeded": 0,
+          "empirical_train_cdf": {
+            "tau1": 0.99992,
+            "tau2": 0.9978133333333333,
+            "mass_over_S": 0.9998933333333333,
+            "mass": 0.9999866666666667,
+            "multiplicity": 0.9756066666666666
+          },
+          "abs_terms_sum": 60085.52999197366,
+          "sse_worst_jet_fraction": 0.002026904411358879,
+          "sse_above_p99_abs_error_fraction": 0.2748712747513012,
+          "lower_than_zero": 0,
+          "higher_than_true_max": 1,
+          "max_abs_error": 0.01785686972392808,
+          "abs_error_q50_q95_q99": [
+            0.0006189145491541717,
+            0.0038323976968950685,
+            0.0071691700385030374
+          ],
+          "pred_min_max": [
+            0.026309376473628028,
+            0.5063293491039637
+          ]
+        },
+        "d7": {
+          "worst_id": "102400150000000447",
+          "worst_row": 76359,
+          "columns": 999,
+          "univariate_train_ranges_exceeded": 0,
+          "empirical_train_cdf": {
+            "tau1": 0.9881266666666667,
+            "tau2": 0.9936133333333333,
+            "mass_over_S": 0.9982066666666667,
+            "mass": 0.9991666666666666,
+            "multiplicity": 0.4847
+          },
+          "abs_terms_sum": 1660811.6523163624,
+          "sse_worst_jet_fraction": 0.006759859152440112,
+          "sse_above_p99_abs_error_fraction": 0.33073567117420655,
+          "lower_than_zero": 0,
+          "higher_than_true_max": 0,
+          "max_abs_error": 0.03220317632192293,
+          "abs_error_q50_q95_q99": [
+            0.0005323449294365595,
+            0.00367495523176795,
+            0.007155113623045925
+          ],
+          "pred_min_max": [
+            0.02427698117354574,
+            0.49810449626675146
+          ]
+        }
+      },
+      "d": {
+        "train_min_tau1": 0.0011773399386793408,
+        "train_max_mass": 310.66351412924007,
+        "test_min_tau1": 0.0007318454756874282,
+        "d3": {
+          "worst_id": "102400128000003109",
+          "worst_row": 65500,
+          "columns": 12,
+          "univariate_train_ranges_exceeded": 0,
+          "empirical_train_cdf": {
+            "tau1": 0.9966533333333333,
+            "tau2": 0.9999866666666667,
+            "mass_over_S": 0.99782,
+            "mass": 0.9989,
+            "multiplicity": 0.9931266666666667
+          },
+          "abs_terms_sum": 19.911968790804334,
+          "sse_worst_jet_fraction": 0.0023410060190510815,
+          "sse_above_p99_abs_error_fraction": 0.18172177053731436,
+          "lower_than_zero": 14,
+          "higher_than_true_max": 0,
+          "max_abs_error": 0.08775248961408164,
+          "abs_error_q50_q95_q99": [
+            0.004596012588451644,
+            0.01614429555690311,
+            0.026554092802618365
+          ],
+          "pred_min_max": [
+            -0.016435780824801637,
+            0.2664903978579558
+          ]
+        },
+        "d6": {
+          "worst_id": "102400308000002056",
+          "worst_row": 157480,
+          "columns": 313,
+          "univariate_train_ranges_exceeded": 0,
+          "empirical_train_cdf": {
+            "tau1": 0.9963333333333333,
+            "tau2": 0.99384,
+            "mass_over_S": 0.9985066666666667,
+            "mass": 0.9992266666666667,
+            "multiplicity": 0.9002066666666667
+          },
+          "abs_terms_sum": 116608.90311184556,
+          "sse_worst_jet_fraction": 0.003983462371703887,
+          "sse_above_p99_abs_error_fraction": 0.2283302747746915,
+          "lower_than_zero": 0,
+          "higher_than_true_max": 0,
+          "max_abs_error": 0.07534136087443671,
+          "abs_error_q50_q95_q99": [
+            0.002864651279704567,
+            0.01038226100277431,
+            0.018003743562149968
+          ],
+          "pred_min_max": [
+            0.004339143586858063,
+            0.31217023014754525
+          ]
+        },
+        "d7": {
+          "worst_id": "102400308000002056",
+          "worst_row": 157480,
+          "columns": 999,
+          "univariate_train_ranges_exceeded": 0,
+          "empirical_train_cdf": {
+            "tau1": 0.9963333333333333,
+            "tau2": 0.99384,
+            "mass_over_S": 0.9985066666666667,
+            "mass": 0.9992266666666667,
+            "multiplicity": 0.9002066666666667
+          },
+          "abs_terms_sum": 4722478.536038752,
+          "sse_worst_jet_fraction": 0.01326259482385192,
+          "sse_above_p99_abs_error_fraction": 0.2786916788596651,
+          "lower_than_zero": 0,
+          "higher_than_true_max": 5,
+          "max_abs_error": 0.1307779654168839,
+          "abs_error_q50_q95_q99": [
+            0.0025623450059200133,
+            0.009606580356887379,
+            0.017328057322555063
+          ],
+          "pred_min_max": [
+            0.002303254167688888,
+            0.3847863970295789
+          ]
+        }
+      },
+      "g": {
+        "train_min_tau1": 0.0011773399386793408,
+        "train_max_mass": 310.66351412924007,
+        "test_min_tau1": 0.0007318454756874282,
+        "d3": {
+          "worst_id": "102400053000002181",
+          "worst_row": 26930,
+          "columns": 12,
+          "univariate_train_ranges_exceeded": 0,
+          "empirical_train_cdf": {
+            "tau1": 0.9999066666666667,
+            "tau2": 0.9998066666666666,
+            "mass_over_S": 0.99998,
+            "mass": 0.99994,
+            "multiplicity": 0.9931266666666667
+          },
+          "abs_terms_sum": 339.97025002494775,
+          "sse_worst_jet_fraction": 0.0006166741584551763,
+          "sse_above_p99_abs_error_fraction": 0.08962021478322608,
+          "lower_than_zero": 366,
+          "higher_than_true_max": 0,
+          "max_abs_error": 0.8268595272842785,
+          "abs_error_q50_q95_q99": [
+            0.0948256153608325,
+            0.30003527907620625,
+            0.3930258667788593
+          ],
+          "pred_min_max": [
+            -0.27650871873391947,
+            1.045785101990672
+          ]
+        },
+        "d6": {
+          "worst_id": "102400058000003389",
+          "worst_row": 29641,
+          "columns": 313,
+          "univariate_train_ranges_exceeded": 0,
+          "empirical_train_cdf": {
+            "tau1": 0.99992,
+            "tau2": 0.9978133333333333,
+            "mass_over_S": 0.9998933333333333,
+            "mass": 0.9999866666666667,
+            "multiplicity": 0.9756066666666666
+          },
+          "abs_terms_sum": 2223583.3315298785,
+          "sse_worst_jet_fraction": 0.001811259523065038,
+          "sse_above_p99_abs_error_fraction": 0.12239945584203671,
+          "lower_than_zero": 69,
+          "higher_than_true_max": 0,
+          "max_abs_error": 1.004993545953711,
+          "abs_error_q50_q95_q99": [
+            0.060577745469946875,
+            0.21952575355832799,
+            0.31466601009230705
+          ],
+          "pred_min_max": [
+            -0.5405515951042135,
+            1.1934678708368274
+          ]
+        },
+        "d7": {
+          "worst_id": "102400058000003389",
+          "worst_row": 29641,
+          "columns": 999,
+          "univariate_train_ranges_exceeded": 0,
+          "empirical_train_cdf": {
+            "tau1": 0.99992,
+            "tau2": 0.9978133333333333,
+            "mass_over_S": 0.9998933333333333,
+            "mass": 0.9999866666666667,
+            "multiplicity": 0.9756066666666666
+          },
+          "abs_terms_sum": 140694168.24322745,
+          "sse_worst_jet_fraction": 0.014292814414408765,
+          "sse_above_p99_abs_error_fraction": 0.16130754227680422,
+          "lower_than_zero": 42,
+          "higher_than_true_max": 4,
+          "max_abs_error": 2.631841246372974,
+          "abs_error_q50_q95_q99": [
+            0.05292918117683526,
+            0.2019481997856024,
+            0.2984927211723834
+          ],
+          "pred_min_max": [
+            -0.9904699699895378,
+            3.096283197222472
+          ]
+        }
+      }
+    },
+    "w": {
+      "b": {
+        "train_min_tau1": 0.0,
+        "train_max_mass": 285.37283371240056,
+        "test_min_tau1": 6.017798311645633e-05,
+        "d3": {
+          "worst_id": "307400060000001590",
+          "worst_row": 30440,
+          "columns": 12,
+          "univariate_train_ranges_exceeded": 0,
+          "empirical_train_cdf": {
+            "tau1": 1.3333333333333333e-05,
+            "tau2": 4.6666666666666665e-05,
+            "mass_over_S": 1.3333333333333333e-05,
+            "mass": 1.3333333333333333e-05,
+            "multiplicity": 4.6666666666666665e-05
+          },
+          "abs_terms_sum": 0.03478719096380282,
+          "sse_worst_jet_fraction": 0.004548366744003045,
+          "sse_above_p99_abs_error_fraction": 0.35045830895985325,
+          "lower_than_zero": 0,
+          "higher_than_true_max": 1,
+          "max_abs_error": 0.031680452195822065,
+          "abs_error_q50_q95_q99": [
+            0.000649831003039239,
+            0.004405146080258694,
+            0.008762975794778936
+          ],
+          "pred_min_max": [
+            0.03478066746740547,
+            0.4809410983838399
+          ]
+        },
+        "d6": {
+          "worst_id": "307400211000002789",
+          "worst_row": 107900,
+          "columns": 313,
+          "univariate_train_ranges_exceeded": 0,
+          "empirical_train_cdf": {
+            "tau1": 0.99986,
+            "tau2": 0.9986333333333334,
+            "mass_over_S": 0.99986,
+            "mass": 0.9997933333333333,
+            "multiplicity": 0.99952
+          },
+          "abs_terms_sum": 38395.88820995211,
+          "sse_worst_jet_fraction": 0.00916003661869764,
+          "sse_above_p99_abs_error_fraction": 0.3898768973330159,
+          "lower_than_zero": 0,
+          "higher_than_true_max": 0,
+          "max_abs_error": 0.02572920375019805,
+          "abs_error_q50_q95_q99": [
+            0.0005323999977206728,
+            0.002116773621841553,
+            0.004725123526407272
+          ],
+          "pred_min_max": [
+            0.024267056166140444,
+            0.4714724588170176
+          ]
+        },
+        "d7": {
+          "worst_id": "307400233000000167",
+          "worst_row": 118801,
+          "columns": 999,
+          "univariate_train_ranges_exceeded": 0,
+          "empirical_train_cdf": {
+            "tau1": 0.99184,
+            "tau2": 0.9997866666666667,
+            "mass_over_S": 0.9979933333333333,
+            "mass": 0.9988,
+            "multiplicity": 0.9933466666666667
+          },
+          "abs_terms_sum": 2017942.9813301293,
+          "sse_worst_jet_fraction": 0.01133064030821358,
+          "sse_above_p99_abs_error_fraction": 0.43734258011640376,
+          "lower_than_zero": 0,
+          "higher_than_true_max": 0,
+          "max_abs_error": 0.0290444097332771,
+          "abs_error_q50_q95_q99": [
+            0.0005252293061865365,
+            0.0020205518212477493,
+            0.004682471257233553
+          ],
+          "pred_min_max": [
+            0.02143470317257245,
+            0.4634629808804528
+          ]
+        }
+      },
+      "e": {
+        "train_min_tau1": 0.0,
+        "train_max_mass": 285.37283371240056,
+        "test_min_tau1": 6.017798311645633e-05,
+        "d3": {
+          "worst_id": "307400227000003292",
+          "worst_row": 116156,
+          "columns": 12,
+          "univariate_train_ranges_exceeded": 0,
+          "empirical_train_cdf": {
+            "tau1": 0.99822,
+            "tau2": 0.9999733333333334,
+            "mass_over_S": 0.99988,
+            "mass": 0.9998133333333333,
+            "multiplicity": 0.99282
+          },
+          "abs_terms_sum": 18.896910552622394,
+          "sse_worst_jet_fraction": 0.0021735263706933045,
+          "sse_above_p99_abs_error_fraction": 0.20683406685130432,
+          "lower_than_zero": 28,
+          "higher_than_true_max": 0,
+          "max_abs_error": 0.06824678984328697,
+          "abs_error_q50_q95_q99": [
+            0.003447381329334101,
+            0.013376942557181281,
+            0.02340683512603983
+          ],
+          "pred_min_max": [
+            -0.01952539580248537,
+            0.22582025783950183
+          ]
+        },
+        "d6": {
+          "worst_id": "307400227000003292",
+          "worst_row": 116156,
+          "columns": 313,
+          "univariate_train_ranges_exceeded": 0,
+          "empirical_train_cdf": {
+            "tau1": 0.99822,
+            "tau2": 0.9999733333333334,
+            "mass_over_S": 0.99988,
+            "mass": 0.9998133333333333,
+            "multiplicity": 0.99282
+          },
+          "abs_terms_sum": 232443.15753987705,
+          "sse_worst_jet_fraction": 0.004245202514743634,
+          "sse_above_p99_abs_error_fraction": 0.29934555250964506,
+          "lower_than_zero": 1,
+          "higher_than_true_max": 0,
+          "max_abs_error": 0.05644870259251872,
+          "abs_error_q50_q95_q99": [
+            0.001562166336612908,
+            0.007674512156240017,
+            0.014999024633483599
+          ],
+          "pred_min_max": [
+            -0.012570819928511768,
+            0.26727441203740576
+          ]
+        },
+        "d7": {
+          "worst_id": "307400063000000316",
+          "worst_row": 31793,
+          "columns": 999,
+          "univariate_train_ranges_exceeded": 0,
+          "empirical_train_cdf": {
+            "tau1": 0.9998933333333333,
+            "tau2": 0.99996,
+            "mass_over_S": 0.9999266666666666,
+            "mass": 0.9999333333333333,
+            "multiplicity": 0.9881733333333333
+          },
+          "abs_terms_sum": 11727699.61558947,
+          "sse_worst_jet_fraction": 0.08719945879779115,
+          "sse_above_p99_abs_error_fraction": 0.4753847957328347,
+          "lower_than_zero": 0,
+          "higher_than_true_max": 5,
+          "max_abs_error": 0.2615498458801413,
+          "abs_error_q50_q95_q99": [
+            0.0013071014253348019,
+            0.00682509664395798,
+            0.014405780865219969
+          ],
+          "pred_min_max": [
+            0.0009675503053418882,
+            0.5085526737216757
+          ]
+        }
+      },
+      "h": {
+        "train_min_tau1": 0.00011126018410210498,
+        "train_max_mass": 285.37283371240056,
+        "test_min_tau1": 6.017798311645633e-05,
+        "d3": {
+          "worst_id": "307400385000001161",
+          "worst_row": 196768,
+          "columns": 12,
+          "univariate_train_ranges_exceeded": 0,
+          "empirical_train_cdf": {
+            "tau1": 0.9998666648888652,
+            "tau2": 0.999973332977773,
+            "mass_over_S": 0.9998999986666489,
+            "mass": 0.9998666648888652,
+            "multiplicity": 0.9959066120881612
+          },
+          "abs_terms_sum": 236.08042094509443,
+          "sse_worst_jet_fraction": 0.0040584167250679445,
+          "sse_above_p99_abs_error_fraction": 0.2345763757400408,
+          "lower_than_zero": 451,
+          "higher_than_true_max": 0,
+          "max_abs_error": 1.3680686946649554,
+          "abs_error_q50_q95_q99": [
+            0.04097510776903053,
+            0.20599341266025328,
+            0.34682888527516537
+          ],
+          "pred_min_max": [
+            -0.7329970671293113,
+            1.0598216647369787
+          ]
+        },
+        "d6": {
+          "worst_id": "307400034000002314",
+          "worst_row": 17216,
+          "columns": 313,
+          "univariate_train_ranges_exceeded": 123,
+          "empirical_train_cdf": {
+            "tau1": 0.0,
+            "tau2": 3.333377778370378e-05,
+            "mass_over_S": 0.0,
+            "mass": 0.0,
+            "multiplicity": 3.333377778370378e-05
+          },
+          "abs_terms_sum": 3.351991864566003,
+          "sse_worst_jet_fraction": 0.006145073126528933,
+          "sse_above_p99_abs_error_fraction": 0.3454617083436665,
+          "lower_than_zero": 35,
+          "higher_than_true_max": 0,
+          "max_abs_error": 1.1305873596186622,
+          "abs_error_q50_q95_q99": [
+            0.017578463671298977,
+            0.13250354378744575,
+            0.2619294694395252
+          ],
+          "pred_min_max": [
+            -0.45230415872612073,
+            1.1305873596186622
+          ]
+        },
+        "d7": {
+          "worst_id": "307400227000003292",
+          "worst_row": 116156,
+          "columns": 999,
+          "univariate_train_ranges_exceeded": 0,
+          "empirical_train_cdf": {
+            "tau1": 0.9982199762663502,
+            "tau2": 0.999973332977773,
+            "mass_over_S": 0.9998799983999787,
+            "mass": 0.9998133308444113,
+            "multiplicity": 0.9928199042653902
+          },
+          "abs_terms_sum": 125640660.75091663,
+          "sse_worst_jet_fraction": 0.07684329746661443,
+          "sse_above_p99_abs_error_fraction": 0.4623772573782355,
+          "lower_than_zero": 28,
+          "higher_than_true_max": 4,
+          "max_abs_error": 3.9640653984554106,
+          "abs_error_q50_q95_q99": [
+            0.014646402475635562,
+            0.12178603250701671,
+            0.24547199842976217
+          ],
+          "pred_min_max": [
+            -0.8084556957432942,
+            4.687585200281784
+          ]
+        }
+      }
+    },
+    "top": {
+      "c": {
+        "train_min_tau1": 0.0,
+        "train_max_mass": 332.81358075167975,
+        "test_min_tau1": 0.0017736556343729583,
+        "d3": {
+          "worst_id": "601400234000002948",
+          "worst_row": 119728,
+          "columns": 12,
+          "univariate_train_ranges_exceeded": 0,
+          "empirical_train_cdf": {
+            "tau1": 0.9958133333333333,
+            "tau2": 0.9503733333333333,
+            "mass_over_S": 0.9995133333333334,
+            "mass": 0.9965266666666667,
+            "multiplicity": 0.9815333333333334
+          },
+          "abs_terms_sum": 3.4668465137719626,
+          "sse_worst_jet_fraction": 0.0012081809799682566,
+          "sse_above_p99_abs_error_fraction": 0.11785807878291697,
+          "lower_than_zero": 0,
+          "higher_than_true_max": 0,
+          "max_abs_error": 0.024698354390081723,
+          "abs_error_q50_q95_q99": [
+            0.0019764310870111074,
+            0.006279329931008701,
+            0.008735603807664954
+          ],
+          "pred_min_max": [
+            0.04592555085590881,
+            0.5225973742066353
+          ]
+        },
+        "d6": {
+          "worst_id": "601400170000003294",
+          "worst_row": 87003,
+          "columns": 313,
+          "univariate_train_ranges_exceeded": 0,
+          "empirical_train_cdf": {
+            "tau1": 0.9934066666666667,
+            "tau2": 0.9379266666666667,
+            "mass_over_S": 0.9985333333333334,
+            "mass": 0.9976866666666667,
+            "multiplicity": 0.9533866666666667
+          },
+          "abs_terms_sum": 12485.569625947079,
+          "sse_worst_jet_fraction": 0.0006909708282891127,
+          "sse_above_p99_abs_error_fraction": 0.10881721360076695,
+          "lower_than_zero": 0,
+          "higher_than_true_max": 0,
+          "max_abs_error": 0.017215137214996012,
+          "abs_error_q50_q95_q99": [
+            0.0017108263518758465,
+            0.005890282343004641,
+            0.007955053912315328
+          ],
+          "pred_min_max": [
+            0.03281858442322232,
+            0.5202400242713807
+          ]
+        },
+        "d7": {
+          "worst_id": "601400042000000269",
+          "worst_row": 21041,
+          "columns": 999,
+          "univariate_train_ranges_exceeded": 0,
+          "empirical_train_cdf": {
+            "tau1": 0.99482,
+            "tau2": 0.9881,
+            "mass_over_S": 0.9965066666666667,
+            "mass": 0.9990866666666667,
+            "multiplicity": 0.9962933333333334
+          },
+          "abs_terms_sum": 1248954.3263165862,
+          "sse_worst_jet_fraction": 0.0020447102337454006,
+          "sse_above_p99_abs_error_fraction": 0.12040622022649877,
+          "lower_than_zero": 0,
+          "higher_than_true_max": 0,
+          "max_abs_error": 0.02977850044297342,
+          "abs_error_q50_q95_q99": [
+            0.001700558996211382,
+            0.005905385615008948,
+            0.0080280997090435
+          ],
+          "pred_min_max": [
+            0.03060821494615544,
+            0.5234766371367743
+          ]
+        }
+      },
+      "f": {
+        "train_min_tau1": 0.0,
+        "train_max_mass": 332.81358075167975,
+        "test_min_tau1": 0.0017736556343729583,
+        "d3": {
+          "worst_id": "601400332000001596",
+          "worst_row": 169699,
+          "columns": 12,
+          "univariate_train_ranges_exceeded": 0,
+          "empirical_train_cdf": {
+            "tau1": 0.9997733333333333,
+            "tau2": 0.9999866666666667,
+            "mass_over_S": 0.9999266666666666,
+            "mass": 0.99994,
+            "multiplicity": 0.9998333333333334
+          },
+          "abs_terms_sum": 34.493489455230915,
+          "sse_worst_jet_fraction": 0.001617320104227445,
+          "sse_above_p99_abs_error_fraction": 0.13450907526766734,
+          "lower_than_zero": 82,
+          "higher_than_true_max": 0,
+          "max_abs_error": 0.11547082978574472,
+          "abs_error_q50_q95_q99": [
+            0.007666801138040059,
+            0.025614659369572138,
+            0.03787457485796284
+          ],
+          "pred_min_max": [
+            -0.05509848271867924,
+            0.29570779936762515
+          ]
+        },
+        "d6": {
+          "worst_id": "601400365000000809",
+          "worst_row": 186498,
+          "columns": 313,
+          "univariate_train_ranges_exceeded": 0,
+          "empirical_train_cdf": {
+            "tau1": 0.99626,
+            "tau2": 0.9993333333333333,
+            "mass_over_S": 0.9982666666666666,
+            "mass": 0.9966866666666667,
+            "multiplicity": 0.8462466666666667
+          },
+          "abs_terms_sum": 153583.84170405855,
+          "sse_worst_jet_fraction": 0.0029129579112149935,
+          "sse_above_p99_abs_error_fraction": 0.24057826439153726,
+          "lower_than_zero": 1,
+          "higher_than_true_max": 1,
+          "max_abs_error": 0.08420651777053081,
+          "abs_error_q50_q95_q99": [
+            0.003294029764465467,
+            0.014193062204725803,
+            0.02529744653092677
+          ],
+          "pred_min_max": [
+            -0.007788196423447115,
+            0.3640694611516574
+          ]
+        },
+        "d7": {
+          "worst_id": "601400036000001807",
+          "worst_row": 18174,
+          "columns": 999,
+          "univariate_train_ranges_exceeded": 0,
+          "empirical_train_cdf": {
+            "tau1": 0.3298333333333333,
+            "tau2": 0.9791933333333334,
+            "mass_over_S": 0.51222,
+            "mass": 0.43967333333333336,
+            "multiplicity": 0.5510133333333334
+          },
+          "abs_terms_sum": 308369.818991987,
+          "sse_worst_jet_fraction": 0.0019783626711111905,
+          "sse_above_p99_abs_error_fraction": 0.2554952580138048,
+          "lower_than_zero": 1,
+          "higher_than_true_max": 0,
+          "max_abs_error": 0.06327047152661541,
+          "abs_error_q50_q95_q99": [
+            0.002792677252005493,
+            0.01306094325534122,
+            0.02357523722375754
+          ],
+          "pred_min_max": [
+            -0.005965107834606687,
+            0.339292459026444
+          ]
+        }
+      },
+      "i": {
+        "train_min_tau1": 0.0006204923170149917,
+        "train_max_mass": 332.81358075167975,
+        "test_min_tau1": 0.0017736556343729583,
+        "d3": {
+          "worst_id": "601400332000001596",
+          "worst_row": 169699,
+          "columns": 12,
+          "univariate_train_ranges_exceeded": 0,
+          "empirical_train_cdf": {
+            "tau1": 0.9997733303110709,
+            "tau2": 0.9999866664888866,
+            "mass_over_S": 0.9999266656888759,
+            "mass": 0.9999399991999893,
+            "multiplicity": 0.9998333311110815
+          },
+          "abs_terms_sum": 162.28961785006186,
+          "sse_worst_jet_fraction": 0.002881785865586778,
+          "sse_above_p99_abs_error_fraction": 0.20625667125586664,
+          "lower_than_zero": 235,
+          "higher_than_true_max": 0,
+          "max_abs_error": 0.9106779113770337,
+          "abs_error_q50_q95_q99": [
+            0.045329072053115274,
+            0.14246242576390844,
+            0.2362747773753733
+          ],
+          "pred_min_max": [
+            -0.2746632525243946,
+            0.7608085093455874
+          ]
+        },
+        "d6": {
+          "worst_id": "601400338000000121",
+          "worst_row": 172560,
+          "columns": 313,
+          "univariate_train_ranges_exceeded": 0,
+          "empirical_train_cdf": {
+            "tau1": 0.005586741156548754,
+            "tau2": 0.24092321230949745,
+            "mass_over_S": 0.019606928092374565,
+            "mass": 0.016180215736209817,
+            "multiplicity": 0.21173615648208644
+          },
+          "abs_terms_sum": 2406.5390112710493,
+          "sse_worst_jet_fraction": 0.0032299879984635286,
+          "sse_above_p99_abs_error_fraction": 0.29396509512771546,
+          "lower_than_zero": 5,
+          "higher_than_true_max": 0,
+          "max_abs_error": 0.4748801826693714,
+          "abs_error_q50_q95_q99": [
+            0.01692124756082361,
+            0.07362364992014817,
+            0.13638589495807196
+          ],
+          "pred_min_max": [
+            -0.07433425847050379,
+            1.0440462753456525
+          ]
+        },
+        "d7": {
+          "worst_id": "601400262000003205",
+          "worst_row": 134108,
+          "columns": 999,
+          "univariate_train_ranges_exceeded": 0,
+          "empirical_train_cdf": {
+            "tau1": 0.00028000373338311175,
+            "tau2": 0.00012666835557807436,
+            "mass_over_S": 0.0013533513780183736,
+            "mass": 0.001066680889078521,
+            "multiplicity": 0.00020000266670222269
+          },
+          "abs_terms_sum": 2380.7391258715297,
+          "sse_worst_jet_fraction": 0.003392712228953926,
+          "sse_above_p99_abs_error_fraction": 0.3101373061392117,
+          "lower_than_zero": 3,
+          "higher_than_true_max": 0,
+          "max_abs_error": 0.42742244266802665,
+          "abs_error_q50_q95_q99": [
+            0.014138650999875546,
+            0.065223526617958,
+            0.11950440491137262
+          ],
+          "pred_min_max": [
+            -0.061682119746747865,
+            0.9756756901658591
+          ]
+        }
+      }
+    }
+  }
+}

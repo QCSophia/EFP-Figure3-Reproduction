@@ -1,0 +1,142 @@
+{
+  "note": "Post-test comparison of modal bin x positions for Truth only. Zero-based, not continuous modes. No refit, rebinning or normalization change.",
+  "source": "ca522763c0da1105123ed136eb9229a3c3ebf26bcadb862c1bd000bb1c906ad3",
+  "histograms": "3433fb9a27e806151e6f2f02cc67f60b77c64a5aa8a536be0ccae1a05ea13697",
+  "panels": {
+    "a": {
+      "reference_bins": [
+        7
+      ],
+      "reference_centers": [
+        0.09623698649456933
+      ],
+      "r1_bins": [
+        8
+      ],
+      "r1_centers": [
+        0.10663541735770055
+      ],
+      "bin_width": 0.010398430863131209
+    },
+    "b": {
+      "reference_bins": [
+        14
+      ],
+      "reference_centers": [
+        0.15778126448700408
+      ],
+      "r1_bins": [
+        14
+      ],
+      "r1_centers": [
+        0.15778126448700408
+      ],
+      "bin_width": 0.010495258156978644
+    },
+    "c": {
+      "reference_bins": [
+        28
+      ],
+      "reference_centers": [
+        0.3213820737009302
+      ],
+      "r1_bins": [
+        28
+      ],
+      "r1_centers": [
+        0.3213820737009302
+      ],
+      "bin_width": 0.010237370408494748
+    },
+    "d": {
+      "reference_bins": [
+        4
+      ],
+      "reference_centers": [
+        0.04245987149396069
+      ],
+      "r1_bins": [
+        3
+      ],
+      "r1_centers": [
+        0.033748643707253334
+      ],
+      "bin_width": 0.008711227786707356
+    },
+    "e": {
+      "reference_bins": [
+        4
+      ],
+      "reference_centers": [
+        0.03152033864685133
+      ],
+      "r1_bins": [
+        3
+      ],
+      "r1_centers": [
+        0.02451581894755104
+      ],
+      "bin_width": 0.007004519699300296
+    },
+    "f": {
+      "reference_bins": [
+        19
+      ],
+      "reference_centers": [
+        0.18969203407230692
+      ],
+      "r1_bins": [
+        15
+      ],
+      "r1_centers": [
+        0.15113382975426243
+      ],
+      "bin_width": 0.009639551079511127
+    },
+    "g": {
+      "reference_bins": [
+        15
+      ],
+      "reference_centers": [
+        0.609225882186716
+      ],
+      "r1_bins": [
+        16
+      ],
+      "r1_centers": [
+        0.6466904159479443
+      ],
+      "bin_width": 0.037464533761228255
+    },
+    "h": {
+      "reference_bins": [
+        7
+      ],
+      "reference_centers": [
+        0.21034635623779638
+      ],
+      "r1_bins": [
+        7
+      ],
+      "r1_centers": [
+        0.21034635623779638
+      ],
+      "bin_width": 0.028046180831706184
+    },
+    "i": {
+      "reference_bins": [
+        16
+      ],
+      "reference_centers": [
+        0.5224436388503632
+      ],
+      "r1_bins": [
+        16
+      ],
+      "r1_centers": [
+        0.5224436388503632
+      ],
+      "bin_width": 0.028202034182890162
+    }
+  }
+}
